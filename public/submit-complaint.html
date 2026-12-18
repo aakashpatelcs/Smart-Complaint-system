@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit Complaint</title>
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">Smart Campus</div>
+      <nav>
+        <a href="/student-dashboard">Dashboard</a>
+        <a href="/submit-complaint">Submit Complaint</a>
+        <a href="/complaint-history">History</a>
+        <a href="/feedback">Feedback</a>
+        <button id="logoutBtn" class="btn danger small">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container form-shell">
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Raise a complaint</h2>
+      </div>
+      <form id="complaintForm" class="form-grid">
+        <label>Title
+          <input type="text" id="title" required />
+        </label>
+        <label>Category
+          <select id="category" required>
+            <option value="">Select category</option>
+            <option value="Infrastructure">Infrastructure</option>
+            <option value="Academic">Academic</option>
+            <option value="Safety">Safety</option>
+            <option value="Sanitation">Sanitation</option>
+            <option value="Facilities">Facilities</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+        <label>Location
+          <input type="text" id="location" placeholder="Hostel, lab, academic block..." />
+        </label>
+        <label class="full-width">Description
+          <textarea id="description" rows="6" required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Submit complaint</button>
+      </form>
+      <div id="complaintMessage" class="message"></div>
+    </section>
+  </main>
+
+  <script src="/js/student.js"></script>
+</body>
+</html>

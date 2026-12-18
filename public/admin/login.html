@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body class="auth-body">
+  <div class="auth-card">
+    <h1>Admin Login</h1>
+    <form id="adminLoginForm">
+      <label>Email
+        <input type="email" id="email" required />
+      </label>
+      <label>Password
+        <input type="password" id="password" required />
+      </label>
+      <button type="submit" class="btn primary">Login</button>
+    </form>
+    <p class="demo-box">Demo admin: admin@campus.edu / admin123</p>
+    <div id="message" class="message"></div>
+  </div>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>

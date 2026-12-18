@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Login</title>
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body class="auth-body">
+  <div class="auth-card">
+    <h1>Student Login</h1>
+    <form id="loginForm">
+      <label>Email
+        <input type="email" id="email" required />
+      </label>
+      <label>Password
+        <input type="password" id="password" required />
+      </label>
+      <button type="submit" class="btn primary">Login</button>
+    </form>
+    <p class="small-text">New student? <a href="/register">Create account</a></p>
+    <p class="demo-box">Demo student: student@campus.edu / student123</p>
+    <div id="message" class="message"></div>
+  </div>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>

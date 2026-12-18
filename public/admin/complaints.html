@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Complaints</title>
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">Smart Campus Admin</div>
+      <nav>
+        <a href="/admin/dashboard">Dashboard</a>
+        <a href="/admin/complaints">Complaints</a>
+        <a href="/admin/users">Users</a>
+        <button id="logoutBtn" class="btn danger small">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="panel">
+      <div class="panel-header">
+        <h2>All complaints</h2>
+      </div>
+      <div id="complaintList" class="card-list"></div>
+    </section>
+  </main>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

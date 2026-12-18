@@ -1,0 +1,26 @@
+{
+  "name": "smart-campus-complaint-management",
+  "version": "1.0.0",
+  "description": "Smart Campus Complaint Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "sqlite",
+    "complaints",
+    "campus"
+  ],
+  "author": "Shivam Maurya",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "sqlite3": "^5.1.7"
+  }
+}

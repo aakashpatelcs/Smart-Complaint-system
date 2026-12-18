@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register</title>
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body class="auth-body">
+  <div class="auth-card">
+    <h1>Create Student Account</h1>
+    <form id="registerForm">
+      <label>Full Name
+        <input type="text" id="name" required />
+      </label>
+      <label>Email
+        <input type="email" id="email" required />
+      </label>
+      <label>Password
+        <input type="password" id="password" required />
+      </label>
+      <button type="submit" class="btn primary">Register</button>
+    </form>
+    <p class="small-text">Already have an account? <a href="/login">Login</a></p>
+    <div id="message" class="message"></div>
+  </div>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>
